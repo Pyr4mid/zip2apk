@@ -1,0 +1,79 @@
+plugins {
+    id 'com.android.application'
+}
+
+def appProps = new Properties()
+rootProject.file('gradle.properties').withInputStream { appProps.load(it) }
+def appVersionCode = (appProps.getProperty('VERSION_CODE') ?: '1').toInteger()
+def appVersionName = appProps.getProperty('VERSION_NAME') ?: '1.0'
+
+// المفتاح محفوظ في المستودع كـbase64؛ بنفكّه هنا لو ملف الـjks مش موجود.
+def jksFile = rootProject.file('keystore/zip2apk.jks')
+def jksB64 = rootProject.file('keystore/zip2apk.jks.b64')
+if (!jksFile.exists() && jksB64.exists()) {
+    jksFile.bytes = jksB64.text.decodeBase64()
+}
+
+def ksPropsFile = rootProject.file('keystore/keystore.properties')
+def ksProps = new Properties()
+if (ksPropsFile.exists()) {
+    ksPropsFile.withInputStream { ksProps.load(it) }
+}
+
+android {
+    namespace 'com.zip2apk'
+    compileSdk 33
+
+    defaultConfig {
+        applicationId 'com.zip2apk'
+        minSdk 21
+        targetSdk 33
+        versionCode appVersionCode
+        versionName appVersionName
+    }
+
+    signingConfigs {
+        release {
+            if (ksPropsFile.exists()) {
+                storeFile rootProject.file('keystore/zip2apk.jks')
+                storePassword ksProps['storePassword']
+                keyAlias ksProps['keyAlias']
+                keyPassword ksProps['keyPassword']
+            }
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            shrinkResources false
+            signingConfig signingConfigs.release
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+
+    testOptions {
+        unitTests {
+            includeAndroidResources = true
+            all { maxHeapSize = '900m' }
+        }
+    }
+
+    lint {
+        abortOnError false
+        checkReleaseBuilds false
+    }
+}
+
+dependencies {
+    testImplementation 'junit:junit:4.13.2'
+    testImplementation 'org.robolectric:robolectric:4.11.1'
+
+    implementation 'androidx.appcompat:appcompat:1.6.1'
+    implementation 'com.google.android.material:material:1.9.0'
+    implementation 'androidx.recyclerview:recyclerview:1.3.2'
+}
