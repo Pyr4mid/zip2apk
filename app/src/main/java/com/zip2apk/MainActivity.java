@@ -65,7 +65,7 @@ public class MainActivity extends ArActivity {
         search = findViewById(R.id.search);
         filterBtn = findViewById(R.id.filterBtn);
         sortBtn = findViewById(R.id.sortBtn);
-        ImageButton more = findViewById(R.id.btnMore);
+        View more = findViewById(R.id.btnMore);
         MaterialButton add = findViewById(R.id.addBtn);
 
         RecyclerView list = findViewById(R.id.list);
