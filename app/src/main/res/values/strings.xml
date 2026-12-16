@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">zip2apk</string>
+    <string name="tagline">مكتبتك لمشاريعك في مكان واحد</string>
+    <string name="stat_projects">مشروع</string>
+    <string name="stat_size">المساحة المستخدمة</string>
+    <string name="search_hint">ابحث باسم المشروع</string>
+    <string name="filter_all">النوع: الكل</string>
+    <string name="sort_newest">الترتيب: الأحدث</string>
+    <string name="sort_oldest">الترتيب: الأقدم</string>
+    <string name="sort_name">الترتيب: الاسم</string>
+    <string name="filter_title">تصفية حسب النوع</string>
+    <string name="sort_title">ترتيب المشاريع</string>
+    <string name="add_project">إضافة مشروع</string>
+    <string name="empty_title">لا يوجد مشاريع بعد</string>
+    <string name="empty_sub">أضف مشروعك الأول واضغط على زر الإضافة</string>
+    <string name="no_results_title">لا يوجد نتائج</string>
+    <string name="no_results_sub">جرّب اسم تاني أو غيّر التصفية</string>
+    <string name="menu_backup">تصدير نسخة احتياطية</string>
+    <string name="menu_restore">استعادة نسخة احتياطية</string>
+    <string name="more">المزيد</string>
+
+    <string name="new_project">مشروع جديد</string>
+    <string name="edit_project">تعديل المشروع</string>
+    <string name="field_name">اسم المشروع</string>
+    <string name="field_desc">وصف مختصر</string>
+    <string name="field_type">نوع المشروع</string>
+    <string name="field_zip">ملف المشروع (ZIP)</string>
+    <string name="field_cover">صورة المشروع</string>
+    <string name="pick_zip">اختر ملف ZIP</string>
+    <string name="pick_cover">اختر صورة</string>
+    <string name="change_zip">تغيير ملف ZIP</string>
+    <string name="change_cover">تغيير الصورة</string>
+    <string name="save">حفظ</string>
+    <string name="cancel">إلغاء</string>
+    <string name="back">رجوع</string>
+    <string name="err_name">اكتب اسم المشروع</string>
+    <string name="err_zip">اختر ملف ZIP للمشروع</string>
+    <string name="saving">جاري الحفظ…</string>
+    <string name="saved">تم حفظ المشروع</string>
+    <string name="save_failed">حصل خطأ أثناء الحفظ</string>
+
+    <string name="detail_title">تفاصيل المشروع</string>
+    <string name="detail_type">النوع</string>
+    <string name="detail_size">حجم الملف</string>
+    <string name="detail_date">تاريخ الإضافة</string>
+    <string name="detail_file">اسم الملف</string>
+    <string name="detail_desc">الوصف</string>
+    <string name="no_desc">لا يوجد وصف</string>
+    <string name="download_zip">تنزيل ملف ZIP</string>
+    <string name="edit">تعديل</string>
+    <string name="delete">حذف</string>
+    <string name="delete_title">حذف المشروع</string>
+    <string name="delete_msg">هيتحذف المشروع وملف ZIP بتاعه نهائيًا. متأكد؟</string>
+    <string name="deleted">تم حذف المشروع</string>
+    <string name="downloading">جاري تجهيز الملف…</string>
+    <string name="download_ok">تم حفظ الملف</string>
+    <string name="download_failed">حصل خطأ أثناء حفظ الملف</string>
+
+    <string name="backup_title">نسخة احتياطية</string>
+    <string name="backup_hint">احفظ ملف واحد فيه كل المشاريع وملفات ZIP</string>
+    <string name="restore_title">استعادة نسخة</string>
+    <string name="restore_hint">اختار ملف النسخة الاحتياطية</string>
+    <string name="backup_working">جاري تجهيز النسخة…</string>
+    <string name="backup_ok">تم حفظ النسخة الاحتياطية</string>
+    <string name="backup_failed">فشل إنشاء النسخة الاحتياطية</string>
+    <string name="restore_ok">تمت استعادة %1$d مشروع</string>
+    <string name="restore_failed">فشلت الاستعادة، تأكد إن الملف نسخة zip2apk</string>
+    <string name="storage_note">المشاريع محفوظة داخل التطبيق على تليفونك</string>
+</resources>
