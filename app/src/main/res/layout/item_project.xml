@@ -54,8 +54,10 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:ellipsize="end"
+                android:gravity="start"
                 android:maxLines="1"
                 android:textColor="@color/text_primary"
+                android:textDirection="locale"
                 android:textSize="16sp"
                 android:textStyle="bold" />
 
@@ -65,8 +67,10 @@
                 android:layout_height="wrap_content"
                 android:layout_marginTop="4dp"
                 android:ellipsize="end"
+                android:gravity="start"
                 android:maxLines="1"
                 android:textColor="@color/text_secondary"
+                android:textDirection="locale"
                 android:textSize="12sp" />
         </LinearLayout>
 
@@ -75,6 +79,7 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_marginStart="8dp"
+            android:gravity="center"
             android:maxLines="1"
             android:textColor="@color/accent_dark"
             android:textSize="11sp" />
