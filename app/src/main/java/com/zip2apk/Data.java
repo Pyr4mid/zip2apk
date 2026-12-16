@@ -41,6 +41,13 @@ class ArActivity extends AppCompatActivity {
         cfg.setLayoutDirection(ar);
         super.attachBaseContext(base.createConfigurationContext(cfg));
     }
+
+    /** يخلي كل الشاشة RTL مهما كانت لغة الجهاز. */
+    @Override
+    public void onContentChanged() {
+        super.onContentChanged();
+        getWindow().getDecorView().setLayoutDirection(android.view.View.LAYOUT_DIRECTION_RTL);
+    }
 }
 
 /** مشروع واحد: البيانات الوصفية + ملف ZIP + صورة اختيارية. */
@@ -408,4 +415,4 @@ class Fmt {
             return null;
         }
     }
-            }
+             }
